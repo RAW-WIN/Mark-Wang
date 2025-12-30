@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Run with The Wind | Mark's Journey</title>
+    <style>
+        :root {
+            --bg-light: #f0f4f8;
+            --bg-white: #ffffff;
+            --text-dark: #333333;
+            --text-light: #666666;
+            --primary-color: #007bff;
+            --secondary-color: #28a745;
+            --font-serif: 'Georgia', 'Times New Roman', serif;
+            --font-sans: 'Lato', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            font-family: var(--font-sans);
+            line-height: 1.7;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 400;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            padding: 1.5rem 5%;
+            background-color: rgba(255, 255, 255, 0.98);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .logo {
+            font-size: 2rem;
+            letter-spacing: 1px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        
+        .logo span {
+            color: var(--secondary-color);
+        }
+
+        header.hero {
+            text-align: center;
+            padding: 6rem 1rem;
+            background-color: var(--bg-white);
+        }
+
+        header.hero h1 {
+            font-size: 4.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        header.hero p {
+            color: var(--text-light);
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .track-section {
+            padding: 5rem 1rem;
+            text-align: center;
+        }
+        
+        .track-section:nth-child(even) {
+            background-color: var(--bg-white);
+        }
+
+        .section-title {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .section-desc {
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+        
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .moment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .moment-card {
+            background: #fff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: left;
+            transition: transform 0.3s ease;
+        }
+
+        .moment-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .moment-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .moment-caption {
+            padding: 1.5rem;
+        }
+
+        .moment-caption h4 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+        
+        .moment-caption p {
+            font-size: 1rem;
+            color: var(--text-light);
+        }
+
+        footer {
+            background: #333;
+            color: #ccc;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">Run with The <span>Wind</span></div>
+</nav>
+
+<header class="hero">
+    <h1>Mark's Journey</h1>
+    <p>A collection of moments, milestones, and passions that light up the path of growth.</p>
+</header>
+
+<!-- CHESS TRACK SECTION -->
+<section class="track-section">
+    <h4 class="section-subtitle">Mind Games</h4>
+    <h2 class="section-title">Chess Track</h2>
+    <p class="section-desc">From the first checkmate to tournament triumphs, a journey of strategy, patience, and foresight.</p>
+    <div class="moment-grid">
+        <div class="moment-card">
+            <img src="First Place K-1 at Space Coast Championship.JPG" alt="First Place K-1 at Space Coast Championship">
+            <div class="moment-caption">
+                <h4>Space Coast Champion</h4>
+                <p>Securing 1st Place in the K-1 division at the Space Coast Scholastic Championship.</p>
+            </div>
+        </div>
+        <div class="moment-card">
+            <img src="2nd Place Team-1st Grade-2022 USCF Championships.jpg" alt="2nd Place Team at USCF Nationals">
+            <div class="moment-caption">
+                <h4>National Success</h4>
+                <p>Celebrating a 2nd Place team victory for the 1st Grade division at the 2022 USCF National Championships.</p>
+            </div>
+        </div>
+        <div class="moment-card">
+            <img src="Play Chess at Florida State Scholastic Championship.jpg" alt="Playing at the Florida State Championship">
+            <div class="moment-caption">
+                <h4>Friendship</h4>
+                <p>Sharing laughter and fun with a great friend by his side at the Florida State Scholastic Championship.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SOCCER TRACK SECTION -->
+<section class="track-section">
+    <h4 class="section-subtitle">On the Field</h4>
+    <h2 class="section-title">Soccer Track</h2>
+    <p class="section-desc">The roar of the crowd, the thrill of the goal, and the unbreakable bond of a team united.</p>
+    <div class="moment-grid">
+        <div class="moment-card">
+            <img src="NONA CUP-U10 Championship.jpg" alt="Nona Cup U10 Champions">
+            <div class="moment-caption">
+                <h4>Nona Cup Champions</h4>
+                <p>Celebrating a great victory with the team at the U10 Nona Cup Championship.</p>
+            </div>
+        </div>
+        <div class="moment-card">
+            <img src="Huagen Soccer.jpg" alt="Huagen Soccer event">
+            <div class="moment-caption">
+                <h4>Community Soccer</h4>
+                <p>Enjoying the game and building friendships at the Huagen soccer event.</p>
+            </div>
+        </div>
+        <div class="moment-card">
+            <img src="Adidas Pic.jpg" alt="Mark in Adidas soccer gear">
+            <div class="moment-caption">
+                <h4>Adidas Cup Champions</h4>
+                <p>Celebrating a great victory with the team at the U8 Adidas Cup Championship.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- VIOLIN TRACK SECTION -->
+<section class="track-section">
+    <h4 class="section-subtitle">The Sound of Music</h4>
+    <h2 class="section-title">Violin Track</h2>
+    <p class="section-desc">From squeaky notes to soaring melodies, the journey of transforming strings and wood into pure emotion.</p>
+    <div class="moment-grid">
+        <div class="moment-card">
+            <img src="IMG_4397.jpg" alt="Mark playing violin on stage">
+            <div class="moment-caption">
+                <h4>Stage Performance</h4>
+                <p>A captivating performance, showcasing dedication and love for music.</p>
+            </div>
+        </div>
+        <div class="moment-card">
+            <img src="IMG_6396.jpg" alt="Mark performing with an orchestra">
+            <div class="moment-caption">
+                <h4>Orchestra Concert</h4>
+                <p>Playing in harmony with the orchestra, a symphony of teamwork and talent.</p>
+            </div>
+        </div>
+        <div class="moment-card">
+            <img src="IMG_6238.jpg" alt="Close-up of Mark playing violin">
+            <div class="moment-caption">
+                <h4>Dressed to Impress</h4>
+                <p>Each note played with precision and heart during a solo performance.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LIFE MOMENTS SECTION -->
+<section class="track-section">
+    <h4 class="section-subtitle">Cherished Memories</h4>
+    <h2 class="section-title">Life Moments</h2>
+    <p class="section-desc">Beyond the tracks of passion, here are the everyday moments that make life an adventure.</p>
+    <div class="moment-grid">
+        <div class="moment-card">
+            <img src="IMG_3860.jpg" alt="Fun at the beach">
+            <div class="moment-caption">
+                <h4>Big Basin Redwoods</h4>
+                <p>Walking among the ancient giants at Big Basin Redwoods State Park.</p>
+            </div>
+        </div>
+        <div class="moment-card">
+            <img src="IMG_0972.jpg" alt="Smiling for the camera">
+            <div class="moment-caption">
+                <h4>Kids Workday</h4>
+                <p>A fun and inspiring day getting a glimpse into the world of work.</p>
+            </div>
+        </div>
+        <div class="moment-card">
+            <img src="IMG_2466.jpg" alt="Posing with a sculpture">
+            <div class="moment-caption">
+                <h4>The Louvre Museum</h4>
+                <p>Exploring world-renowned art and history at the Louvre in Paris.</p>
+            </div>
+        </div>
+         <div class="moment-card">
+            <img src="IMG_2695.jpg" alt="Enjoying the outdoors">
+            <div class="moment-caption">
+                <h4>PSG Stadium</h4>
+                <p>A visit to the legendary Parc des Princes, home of Paris Saint-Germain.</p>
+            </div>
+        </div>
+        <div class="moment-card">
+            <img src="IMG_2806.jpg" alt="A special event">
+            <div class="moment-caption">
+                <h4>La Tour Eiffel</h4>
+                <p>A memorable visit to the iconic Eiffel Tower in Paris.</p>
+            </div>
+        </div>
+        <div class="moment-card">
+            <img src="IMG_3414.jpg" alt="A happy memory">
+            <div class="moment-caption">
+                <h4>JetSki With Daddy</h4>
+                <p>An exciting day on the water, sharing an adventure with Dad.</p>
+            </div>
+        </div>
+         <div class="moment-card">
+            <img src="IMG_3696.jpg" alt="A moment of joy">
+            <div class="moment-caption">
+                <h4>Golden Gate Bridge</h4>
+                <p>Taking in the breathtaking views of the iconic Golden Gate Bridge.</p>
+            </div>
+        </div>
+        <div class="moment-card">
+            <img src="IMG_4151.jpg" alt="Fun with a friend">
+            <div class="moment-caption">
+                <h4>Guilin Shanshui</h4>
+                <p>Enjoying the breathtaking "mountain and water" scenery of Guilin.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Run with The Wind</p>
+    <p>Mark's Journey of Growth and Passion</p>
+</footer>
+
+</body>
+</html>
+
